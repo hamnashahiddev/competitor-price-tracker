@@ -1,0 +1,68 @@
+```gitignore
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.local
+.env.*
+
+# ==========================
+# API Keys & Secrets
+# ==========================
+secrets.json
+credentials.json
+config.local.json
+
+# ==========================
+# Log Files
+# ==========================
+*.log
+logs/
+
+# ==========================
+# Temporary Files
+# ==========================
+tmp/
+temp/
+*.tmp
+
+# ==========================
+# Node.js (if used)
+# ==========================
+node_modules/
+npm-debug.log*
+
+# ==========================
+# Python (if used)
+# ==========================
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ==========================
+# Exported Backup Files
+# ==========================
+*.zip
+*.bak
+
+# ==========================
+# Sensitive Data
+# ==========================
+*.pem
+*.key
+*.p12
+*.crt
+```
